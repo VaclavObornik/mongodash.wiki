@@ -7,3 +7,4 @@
   - changestreams (?) - how to distribute between multiple workers?
 - cached fetcher
 - migrations wrapper for MongoDB
+- MongoDB version test
